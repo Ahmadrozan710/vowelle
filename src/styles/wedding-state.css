@@ -1,0 +1,28 @@
+/* Layar status buku tamu (memuat / tautan tidak ditemukan / ditutup): memakai token warna tiap tema */
+.wedding-state {
+  margin: auto 0;
+  width: min(100%, 340px);
+  box-sizing: border-box;
+  padding: 28px 24px;
+  border-radius: 24px;
+  text-align: center;
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  color: var(--primary-text);
+  box-shadow: 0 14px 48px rgba(0, 0, 0, 0.28);
+  font-family: 'Montserrat', sans-serif;
+}
+.wedding-state-logo {
+  display: block;
+  margin-bottom: 14px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+.wedding-state p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: var(--secondary-text);
+}
